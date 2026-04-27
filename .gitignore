@@ -1,0 +1,12 @@
+media/
+media/
+*.csv
+*.pkl
+media/
+*.pkl
+*.csv
+media/
+*.pkl
+*.csv
+__pycache__/
+*.pyc
